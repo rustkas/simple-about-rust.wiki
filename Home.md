@@ -1,1 +1,1 @@
-Welcome to the simple-about-rust wiki!
+Здесь собраны дополнительные поясняющие талицы и схемы.
